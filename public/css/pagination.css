@@ -1,0 +1,57 @@
+.custom-pagination {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+    gap: 5px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+    font-family: sans-serif;
+}
+
+.custom-pagination li {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+
+.custom-pagination li a,
+.custom-pagination li span {
+    display: block;
+    padding: 8px 14px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.custom-pagination li a:hover {
+    background: #007bff;
+    color: white;
+}
+
+.custom-pagination li.active span {
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+.custom-pagination li.disabled span {
+    color: #ccc;
+    cursor: not-allowed;
+    background: #f8f8f8;
+}
+
+.custom-pagination li.dots span {
+    color: #555;
+    cursor: default;
+}
+
+@media screen and (max-width: 500px) {
+    .custom-pagination li a,
+    .custom-pagination li span {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}

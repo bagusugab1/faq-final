@@ -1,0 +1,197 @@
+/* Reset CSS */
+body,
+h1,
+p,
+table,
+th,
+td,
+input,
+button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+/* Container Styling */
+.container {
+    max-width: 1020px;
+    background: #fff;
+
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #555;
+}
+
+/* Navigation Styling */
+.nav {
+    margin-bottom: 20px;
+    border-top: 1px solid #ebebeb;
+    border-bottom: 1px solid #ebebeb;
+    /* border-radius: 5px; */
+    padding: 0px 10px;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Spacing between menu items */
+}
+
+.nav ul li {
+    display: inline;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 5px;
+    background-color: #34495e;
+    transition: background-color 0.3s;
+}
+
+.nav ul li a:hover {
+    background-color: #555; /* Darker blue for hover */
+    color: #fff;
+}
+
+/* Subheading Styling */
+h3 {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #555;
+}
+
+/* Form Styling */
+form {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.tombol {
+    display: inline-block;
+    background-color: #34495e;
+    color: #fff;
+    padding: 6px 6px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.tombol:hover {
+    background-color: #555;
+}
+.aksi-cell .tombol {
+    align-items: center;
+    display: flex;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+thead {
+    background-color: #34495e;
+    color: #fff;
+}
+.tittle-table {
+    text-align: center;
+    width: 200px;
+}
+.table-desc {
+    max-width: 350px;
+    /* batasi lebar kolom deskripsi */
+    white-space: nowrap;
+    /* jangan pindah baris */
+    overflow: hidden;
+    /* sembunyikan teks berlebih */
+    text-overflow: ellipsis;
+    /* tambahkan ... jika teks terlalu panjang */
+}
+table th,
+table td {
+    padding: 8px 12px;
+    text-align: left;
+    vertical-align: top;
+    border: 1px solid #ddd;
+    word-wrap: break-word; /* teks panjang otomatis turun */
+    white-space: normal; /* teks bisa pecah baris */
+}
+th,
+td {
+    text-align: justify;
+    text-justify: inter-word;
+    padding: 8px;
+    max-width: 300px;
+    word-wrap: break-word;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.footer {
+    margin-top: 10px;
+    border-top: 1px solid #ebebeb;
+    padding: 10px;
+    text-align: center;
+    font-size: 75%;
+    font-style: italic;
+}
+
+.aksi-cell {
+    display: flex; /* bikin sejajar */
+    gap: 8px; /* jarak antar tombol */
+    align-items: center; /* biar rata tengah vertikal */
+}
+
+.aksi-cell form {
+    margin: 20px 5px;
+}
